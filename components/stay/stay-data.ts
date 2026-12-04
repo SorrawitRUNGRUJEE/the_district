@@ -78,7 +78,6 @@ export const STAY_DORM_ROOMS: StayRoom[] = [
       "commonAmenities.locker",
       "commonAmenities.ac",
       "commonAmenities.facilitiesAccess",
-      "commonAmenities.shuttle",
       "commonAmenities.frontDesk",
     ],
     images: {
@@ -109,7 +108,6 @@ export const STAY_DORM_ROOMS: StayRoom[] = [
       "commonAmenities.locker",
       "commonAmenities.ac",
       "commonAmenities.facilitiesAccess",
-      "commonAmenities.shuttle",
       "commonAmenities.frontDesk",
     ],
     images: {
@@ -146,7 +144,6 @@ export const STAY_PRIVATE_ROOMS: StayRoom[] = [
       "commonAmenities.safetyBox",
       "commonAmenities.miniFridge",
       "commonAmenities.facilitiesAccess",
-      "commonAmenities.shuttle",
       "commonAmenities.frontDesk",
     ],
     images: {
@@ -177,7 +174,6 @@ export const STAY_PRIVATE_ROOMS: StayRoom[] = [
       "commonAmenities.locker",
       "commonAmenities.readingLight",
       "commonAmenities.facilitiesAccess",
-      "commonAmenities.shuttle",
       "commonAmenities.frontDesk",
     ],
     images: {
@@ -208,7 +204,6 @@ export const STAY_PRIVATE_ROOMS: StayRoom[] = [
       "commonAmenities.safetyBox",
       "commonAmenities.miniFridge",
       "commonAmenities.facilitiesAccess",
-      "commonAmenities.shuttle",
       "commonAmenities.frontDesk",
     ],
     images: {
@@ -239,7 +234,6 @@ export const STAY_PRIVATE_ROOMS: StayRoom[] = [
       "commonAmenities.locker",
       "commonAmenities.readingLight",
       "commonAmenities.facilitiesAccess",
-      "commonAmenities.shuttle",
       "commonAmenities.frontDesk",
     ],
     images: {
@@ -270,7 +264,6 @@ export const STAY_PRIVATE_ROOMS: StayRoom[] = [
       "commonAmenities.safetyBox",
       "commonAmenities.miniFridge",
       "commonAmenities.facilitiesAccess",
-      "commonAmenities.shuttle",
       "commonAmenities.frontDesk",
     ],
     images: {
